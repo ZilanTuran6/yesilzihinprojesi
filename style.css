@@ -1,0 +1,410 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Oxanium:wght@200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'sans-serif';
+}
+
+
+
+
+
+
+
+
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+    align-items: center;
+}
+
+.navbar-left {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.navbar-left a {
+    text-decoration: none;
+}
+
+.title {
+    font-size: 30px;
+    font-family: 'Indie Flower';
+    color: black;
+}
+
+
+.navbar-right {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.navbar-right i {
+    font-size: 30px;
+    display: flex;
+
+
+}
+
+
+
+/* banner */
+
+.banner {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c1dcdc;
+    width: 90%;
+    margin: auto;
+    padding: 20px 50px;
+    border-radius: 15px;
+}
+
+
+.banner-left {
+    /* border: 5px solid green; */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.banner-left-title {
+    font-size: 50px;
+}
+
+.banner-left-contents {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.banner-left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+
+}
+
+.banner-left-content span:nth-child(1) {
+    font-weight: 800;
+    font-size: 18px;
+    font-size: 24px;
+
+}
+
+hr {
+    background-color: black;
+    width: 3px;
+    border: none;
+
+}
+
+.banner-right {
+    /* border: 5px solid blue; */
+}
+
+.banner-left-search {
+    /* border: 3px solid black; */
+    background-color: white;
+    padding: 10px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 250px;
+}
+
+
+.banner-left-search input {
+    padding: 5px;
+    border: none;
+    outline: none;
+}
+
+
+.banner-left-search button {
+    padding: 5px 10px;
+    background-color: #c1dcdc;
+    border: none;
+    border-radius: 10px;
+
+
+}
+
+
+/* product */
+
+.product {
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    margin: auto;
+    margin-top: 50px;
+    gap: 50px;
+
+}
+
+
+.product-left {
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    gap: 30px;
+}
+
+.product-left h1 {
+    font-size: 40px;
+}
+
+.product-left span {
+    font-size: 20px;
+}
+
+.product-left button {
+    background-color: #c1dcdc;
+    border: none;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 150px;
+    border-radius: 10px;
+    gap: 5px;
+
+
+}
+
+.product-right {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+}
+
+.product-right-card h2 {
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.product-right-card p {
+    color: #353a3a;
+}
+
+.product-right-card img {
+    width: 100%;
+}
+
+/* about */
+
+
+.about {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 50px;
+    background-color: rgba(169, 169, 169, 0.227);
+}
+
+
+
+.about-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.about-title h1 {
+    font-size: 40px;
+}
+
+.about-title span {
+    color: gray;
+}
+
+
+.about-cards {
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+
+}
+
+.about-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.about-card i {
+    font-size: 40px;
+    background-color: #c1dcdc;
+    padding: 10px;
+    border-radius: 100%;
+
+}
+
+
+.categories {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    gap: 40px;
+}
+
+.categories-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+
+
+}
+
+.categories-title p {
+    color: grey;
+}
+
+
+.categories-cards {
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    margin: auto;
+    gap: 15px;
+    text-align: center;
+}
+
+.categories-cards img {
+    width: 100%;
+}
+.categories-cards p{
+    font-size: 20px;
+}
+
+.categories-down {
+    display: flex;
+    flex-direction: column;
+
+}
+.categories-down span{
+    color: grey;
+    font-size: 20px;
+}
+
+.categories-down button {
+    background-color: #c1dcdc;
+    border: none;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    width: 150px;
+    border-radius: 10px;
+    gap: 5px;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+/* footer */
+
+
+.footer{
+    background-color: #c1dcdc;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    margin: auto;
+    margin-top: 50px;
+
+}
+
+
+
+.footer-left{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 80px;
+    margin-top: 20px;
+
+}
+
+.footer-left  h1{
+    font-size: 40px;
+    font-family: 'Indie Flower';
+    color: black;
+}
+.footer-left p{
+    font-size: 15px;
+    color: gray;
+}
+
+.footer-left div a i{
+    font-size: 30px;
+    color: gray;
+    border: 1px solid gray;
+    padding: 10px;
+    border-radius: 100%;
+}
+
+.footer-left div a i:hover{
+    color: black;
+    transform: scale(1.1);
+}
+.footer-left-social{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.footer-left-social i{
+    font-size: 30px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.footer-right{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 50px;
+}
+
+.footer-right ul li{
+    list-style-type: none;
+    margin-right: 20px;
+    margin-bottom: 7px;
+    font-size: 20px;
+}
+
+
+.footer-right ul li:nth-child(1){
+    font-weight: 900;
+}
